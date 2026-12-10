@@ -57,7 +57,7 @@ Construo sistemas e extraio decisões dos dados. No desenvolvimento, trabalho co
 
 | Projeto | O que faz | Minha parte | Stack |
 |---|---|---|---|
-| thecoders `[link do repositório]` | Plataforma web criada em hackathon, com avaliação por IA | Serviço de avaliação por IA no back-end e componentes React no front (144 commits). Projeto em equipe | React, FastAPI, Supabase, Groq |
+| [thecoders] (https://github.com/juninhos-comunidade/thecoders) | Plataforma web criada em hackathon, com avaliação por IA | Serviço de avaliação por IA no back-end e componentes React no front (144 commits). Projeto em equipe | React, FastAPI, Supabase, Groq |
 | [aiagent](https://github.com/laisbrme/aiagent) | Agente de IA que analisa dados financeiros e notícias para avaliar ações | Projeto individual | Python, CrewAI, OpenAI |
 | [API-sistema-ECommerce](https://github.com/laisbrme/API-sistema-ECommerce) | API REST de e-commerce com produtos, categorias, clientes e endereços | Projeto individual | Java, Spring Boot, PostgreSQL |
 | RC-ADS `[link do repositório]` | Sistema web desenvolvido em equipe de 7 pessoas | Autenticação JWT/Spring Security no back-end e telas de admin/dashboard no front | Java, Spring Boot, React |
