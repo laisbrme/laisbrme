@@ -1,111 +1,74 @@
-# Olá! Eu sou a Laís! 👋🏾
+# Olá, eu sou a Laís 👋
 
-## 🚀 Sobre Mim
+**Desenvolvedora Full Stack · Analista de Dados**
+Analista e Desenvolvedora de Sistemas (UNIFAA)
 
-Sou Engenheira Eletricista pela Universidade Federal de Santa Maria (UFSM) e atualmente curso Análise e Desenvolvimento de Sistemas pelo Centro Universitário de Valença (UNIFAA). Sou apaixonada por programação, automação e eletrônica, e acredito que a automação tem o poder de transformar a vida das pessoas e estou sempre em busca de aprender e aplicar novas tecnologias. Meu objetivo é aplicar meus conhecimentos para criar soluções inovadoras e eficientes. 
+## Sobre mim
 
-## 🛠 Habilidades
+Construo sistemas e extraio decisões dos dados. No desenvolvimento, trabalho com React, Java/Spring Boot e Python/FastAPI, além de apps mobile com React Native. Em dados, faço análise exploratória com Python/pandas, consultas em SQL, dashboards e modelos de machine learning, e também aplico LLMs em agentes e automações.
 
-<img src="https://img.icons8.com/color/2x/python.png" width="50" alt="Python" title="Python"> <img src="https://cdn.icon-icons.com/icons2/2699/PNG/512/java_logo_icon_169577.png" width="50" alt="Java" title="Java"> <img src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Emblem-500x281.png" width="75" alt="JavaScript" title="JavaScript"> <img src="https://img.icons8.com/color/2x/html-5.png" width="50" alt="HTML5" title="HTML5"> <img src="https://img.icons8.com/color/2x/css3.png" width="50" alt="CSS3" title="CSS3"> <img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/react_original_logo_icon_146374.png" width="50" alt="React" title="React">
+## Habilidades
 
-## 🚀 Projetos em Destaque
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-<table class="tg"><thead>
-  <tr>
-    <th class="tg-0pky">Projetos</th>
-    <th class="tg-0pky">Skills</th>
-    <th class="tg-0pky">Apresentação</th>
-  </tr></thead>
-<tbody>
-  <tr>
-    <td class="tg-0pky">
-      <a href="https://github.com/laisbrme/API-sistema-ECommerce">API-sistema-ECommerce</a>
-    </td>
-    <td class="tg-0pky">
-      <ul>
-        <li>Desenvolvimento de APIs RESTful com Java e Spring Boot</li>
-        <li>Modelagem de banco de dados relacional com PostgreSQL</li>
-        <li>Implementação de operações CRUD para entidades como produtos, categorias, clientes e endereços</li>
-        <li>Estruturação de projetos back-end escaláveis e modulares</li>
-        <li>Utilização de boas práticas de desenvolvimento e versionamento com Git</li>
-      </ul>
-    </td>
-    <td class="tg-0pky">
-      <p>Este projeto evidencia minha capacidade de construir uma API robusta para um sistema de e-commerce, utilizando tecnologias amplamente adotadas no mercado. A estrutura modular e a integração com PostgreSQL demonstram proficiência em back-end, alinhando-se com desenvolvimento full stack.</p>
-    </td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">
-      <a href="https://github.com/laisbrme/CRUD-Completo-React">CRUD-Completo-React</a>
-    </td>
-    <td class="tg-0pky">
-      <ul>
-        <li>Desenvolvimento de interfaces web com React.js</li>
-        <li>Gerenciamento de estado e rotas em aplicações SPA (Single Page Application)</li>
-        <li>Consumo de APIs RESTful para operações CRUD</li>
-        <li>Aplicação de bibliotecas como Bootstrap e SweetAlert2 para aprimorar a experiência do usuário</li>
-        <li>Evolução de um projeto básico em HTML/CSS/JavaScript para uma aplicação moderna com React</li>
-      </ul>
-    </td>
-    <td class="tg-0pky">
-      <p>Este repositório mostra minha evolução no desenvolvimento front-end, partindo de uma base simples até a implementação de uma aplicação SPA com React. A capacidade de consumir APIs e aprimorar a interface do usuário reflete habilidades essenciais para o desenvolvimento full stack.</p>
-    </td>
-  </tr>
-  <tr>
-    <td class="tg-0lax">
-      <a href="https://github.com/laisbrme/aiagent">aiagent</a>
-    </td>
-    <td class="tg-0lax">
-      <ul>
-        <li>Desenvolvimento de aplicações com Python</li>
-        <li>Integração com modelos de linguagem (LLMs) como o GPT-3.5-Turbo da OpenAI</li>
-        <li>Análise de dados financeiros e notícias para avaliação de ações</li>
-        <li>Construção de agentes inteligentes utilizando a biblioteca CrewAI</li>
-        <li>Implementação de interfaces amigáveis para interação com o usuário</li>
-      </ul>
-    </td>
-    <td class="tg-0lax">
-      <p>Este projeto destaca minha iniciativa em explorar inteligência artificial aplicada ao mercado financeiro. A integração com LLMs e a análise de dados demonstram competências avançadas, diferenciando seu portfólio e alinhando-se com tendências emergentes na área de tecnologia.</p>
-    </td>
-  </tr>
-  <tr>
-    <td class="tg-0lax">
-      <a href="https://github.com/laisbrme/BookConnect">BookConnect</a>
-    </td>
-    <td class="tg-0lax">
-      <ul>
-        <li>Desenvolvimento de aplicativos móveis com React Native</li>
-        <li>Estruturação de navegação e rotas em aplicações mobile</li>
-        <li>Design de interfaces responsivas e amigáveis para o usuário</li>
-        <li>Gerenciamento de estados e componentes em aplicações móveis</li>
-        <li>Implementação de funcionalidades específicas para uma livraria fictícia</li>
-      </ul>
-    </td>
-    <td class="tg-0lax">
-      <p>Este aplicativo móvel demonstra minha versatilidade no desenvolvimento de soluções além do ambiente web. A utilização de React Native para criar uma aplicação funcional e esteticamente agradável reforça minhas habilidades em desenvolvimento mobile.</p>
-    </td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">
-      <a href="https://github.com/laisbrme/game-developer">game-developer</a>
-    </td>
-    <td class="tg-0pky">
-      <ul>
-        <li>Desenvolvimento de jogos 2D para navegadores utilizando HTML5, CSS e JavaScript</li>
-        <li>Manipulação de elementos gráficos e eventos de teclado para controle de personagens</li>
-        <li>Implementação de lógica de jogo, incluindo detecção de colisões e sistema de pontuação</li>
-        <li>Estruturação de projetos interativos com foco em desempenho e usabilidade</li>
-      </ul>
-    </td>
-    <td class="tg-0pky">
-      <p>Este projeto evidencia minha criatividade e domínio de lógica de programação ao desenvolver um jogo interativo para navegadores. A capacidade de manipular elementos gráficos e eventos em tempo real demonstra minhas habilidades técnicas, especialmente em contextos que exigem interatividade e desempenho.</p>
-    </td>
-  </tr>
-</tbody>
-</table>
+**Backend**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-## 🔗 Contato
-<div> 
-  <a href = "mailto: eng.laisbm@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/lais-brum/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+**Mobile**
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Dados e BI**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**IA e Automação**
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**Ferramentas**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+## Projetos em destaque
+
+### Full Stack e IA
+
+| Projeto | O que faz | Minha parte | Stack |
+|---|---|---|---|
+| thecoders `[link do repositório]` | Plataforma web criada em hackathon, com avaliação por IA | Serviço de avaliação por IA no back-end e componentes React no front (144 commits). Projeto em equipe | React, FastAPI, Supabase, Groq |
+| [aiagent](https://github.com/laisbrme/aiagent) | Agente de IA que analisa dados financeiros e notícias para avaliar ações | Projeto individual | Python, CrewAI, OpenAI |
+| [API-sistema-ECommerce](https://github.com/laisbrme/API-sistema-ECommerce) | API REST de e-commerce com produtos, categorias, clientes e endereços | Projeto individual | Java, Spring Boot, PostgreSQL |
+| RC-ADS `[link do repositório]` | Sistema web desenvolvido em equipe de 7 pessoas | Autenticação JWT/Spring Security no back-end e telas de admin/dashboard no front | Java, Spring Boot, React |
+| [robo-vagas-linkedin](https://github.com/laisbrme/robo-vagas-linkedin) | Busca vagas no LinkedIn, avalia com LLM e avisa no Telegram, rodando de forma agendada | Projeto individual | Python, Apify, Groq, GitHub Actions |
+
+### Dados e Machine Learning
+
+| Projeto | O que faz | Minha parte | Stack |
+|---|---|---|---|
+| [olist-delivery-time-ml](https://github.com/laisbrme/olist-delivery-time-ml) | Prevê o tempo de entrega (em dias) de pedidos de e-commerce com dados reais da Olist. Melhor modelo: Random Forest, R² 0,77 e erro médio de cerca de 3 dias, comparado com kNN, SVM e regressão linear | Projeto individual | Python, Orange Data Mining |
+
+Também participei, em grupo de 4, de uma análise de dados de e-commerce brasileiro: análise exploratória em Python/pandas, views em SQL e dashboard no Looker Studio.
+
+### Outros projetos
+
+[CRUD-Completo-React](https://github.com/laisbrme/CRUD-Completo-React) · [BookConnect](https://github.com/laisbrme/BookConnect) (React Native) · [game-developer](https://github.com/laisbrme/game-developer) (jogo 2D em Canvas)
+
+## Contato
+
+[![Gmail](https://img.shields.io/badge/-Gmail-333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eng.laisbm@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lais-brum/)
